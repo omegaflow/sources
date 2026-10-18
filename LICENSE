@@ -40,6 +40,8 @@ https://atmos.nmsu.edu/pdsd/archive/data/co-s-rss-1-sroc15-v10/ | PD-USGov | htt
 https://aviationweather.gov/api/data/metar?ids=EDDF,EDDM,EGLL,KJFK,RJTT&format=json | PD-USGov | https://gml.noaa.gov/about/disclaimer.html
 https://aviationweather.gov/api/data/pirep?bbox=-90,-180,90,180&hours=3&format=json | PD-USGov | https://gml.noaa.gov/about/disclaimer.html
 https://aviationweather.gov/api/data/pirep?id=KJFK&distance=2000&format=json&age=6 | PD-USGov | https://gml.noaa.gov/about/disclaimer.html
+https://cdaweb.gsfc.nasa.gov/hapi/data?id=AC_H0_MFI&time.min=2017-07-01T00:00:00Z&time.max=2026-08-04T00:00:00Z&parameters=Magnitude,BGSM&format=json | PD-USGov | https://spdf.gsfc.nasa.gov/data_use_policy.html
+https://cdaweb.gsfc.nasa.gov/hapi/data?id=AC_K0_SWE&time.min=2017-07-01T00:00:00Z&time.max=2026-10-10T00:00:00Z&parameters=Np,Vp&format=json | PD-USGov | https://spdf.gsfc.nasa.gov/data_use_policy.html
 https://cdaweb.gsfc.nasa.gov/hapi/data?id=MMS1_EDP_FAST_L2_DCE&time.min={hour_ago}T00:00:00Z&time.max={now}Z&parameters=mms1_edp_dce_gse_fast_l2&format=json | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://cdaweb.gsfc.nasa.gov/hapi/data?id=MMS1_FGM_SRVY_L2@0&time.min={hour_ago}T00:00:00Z&time.max={now}Z&parameters=mms1_fgm_b_gse_srvy_l2_clean&format=json | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://cdaweb.gsfc.nasa.gov/hapi/data?id=MMS1_FPI_FAST_L2_DES-MOMS&time.min={hour_ago}T00:00:00Z&time.max={now}Z&parameters=mms1_des_numberdensity_fast,mms1_des_bulkv_gse_fast&format=json | PD-USGov | https://sti.nasa.gov/disclaimers/
@@ -151,8 +153,6 @@ https://github.com/omegaflow/sources/releases/download/bicepkeck.org/bk18_bandpo
 https://github.com/omegaflow/sources/releases/download/bison.ph.bham.ac.uk/bison_pmode.bin | free-open | https://bison.ph.bham.ac.uk/portal/about
 https://github.com/omegaflow/sources/releases/download/casda.csiro.au/wallaby_pdr2_sourcecatalogue.json | CC-BY-4.0 | https://doi.org/10.25919/qw7w-tn96
 https://github.com/omegaflow/sources/releases/download/cdaw.gsfc.nasa.gov/soho_lasco_cme.bin | PD-USGov | https://sti.nasa.gov/disclaimers/
-https://github.com/omegaflow/sources/releases/download/cdaweb.gsfc.nasa.gov/ace_h0_mfi_hourly.json | PD-USGov | https://spdf.gsfc.nasa.gov/data_use_policy.html
-https://github.com/omegaflow/sources/releases/download/cdaweb.gsfc.nasa.gov/ace_k0_swe_hourly.json | PD-USGov | https://spdf.gsfc.nasa.gov/data_use_policy.html
 https://github.com/omegaflow/sources/releases/download/cdaweb.gsfc.nasa.gov/cdaweb_roti_20121201.bin | CC0-1.0 | https://spdf.gsfc.nasa.gov/data_use_policy.html
 https://github.com/omegaflow/sources/releases/download/cdaweb.gsfc.nasa.gov/cdaweb_tec.bin | CC0-1.0 | https://spdf.gsfc.nasa.gov/data_use_policy.html
 https://github.com/omegaflow/sources/releases/download/cdaweb.gsfc.nasa.gov/de2_ua16s_all.csv | CC0-1.0 | https://doi.org/10.48322/z50y-hd65
