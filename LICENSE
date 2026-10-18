@@ -260,6 +260,7 @@ https://github.com/omegaflow/sources/releases/download/exoplanetarchive.ipac.cal
 https://github.com/omegaflow/sources/releases/download/exoplanetarchive.ipac.caltech.edu/curated48_spectra.bin | other-attribution | https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html
 https://github.com/omegaflow/sources/releases/download/eyes.nasa.gov/dsn_snapshot.bin | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://github.com/omegaflow/sources/releases/download/fermi.gsfc.nasa.gov/fermi_4lac.bin | PD-USGov | https://sti.nasa.gov/disclaimers/
+https://github.com/omegaflow/sources/releases/download/fermi.gsfc.nasa.gov/gbm_tgf_catalog_offline.csv | PD-USGov | https://fermi.gsfc.nasa.gov/
 https://github.com/omegaflow/sources/releases/download/figshare.com/eaglei_2014.bin | CC-BY-4.0 | https://doi.org/10.6084/m9.figshare.24237376
 https://github.com/omegaflow/sources/releases/download/firms.modaps.eosdis.nasa.gov/MODIS_C6_1_Global_7d.csv | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://github.com/omegaflow/sources/releases/download/fits.gsfc.nasa.gov/WFPC2u5780205r_c0fx.fits | PD-USGov | https://sti.nasa.gov/disclaimers/
