@@ -94,6 +94,7 @@ https://dataverse.harvard.edu/api/access/datafile/7502710 | dataverse-per-datase
 https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+TOP+3000+raj2000,dej2000,flux_dens_blue,flux_dens_red+FROM+ohmaser.masers+WHERE+flux_dens_red+IS+NOT+NULL | per-service-terms | https://dc.g-vo.org/
 https://dc.g-vo.org/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+TOP+3000+raj2000,dej2000,rv,teff_k,Jmag,parallax+FROM+rave.main+WHERE+parallax+IS+NOT+NULL | per-service-terms | https://dc.g-vo.org/
 https://dhm.gov.np/hydrology/hms-Single/4913 | DHM-open | https://dhm.gov.np/pages/about-us
+https://downloads.sws.bom.gov.au/wdc/iondata/de/juliusruh/0318.00/ | SWS-WDC-Conditions | https://www.sws.bom.gov.au/World_Data_Centre
 https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson | PD-USGov | https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
 https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime={hour_ago}&latitude={lat}&longitude={lon}&maxradiuskm=500&minmagnitude=2.0 | PD-USGov | https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
 https://earthquake.usgs.gov/fdsnws/event/1/query?format=quakeml&producttype=moment-tensor&starttime={week_ago}&includeallmagnitudes=true | PD-USGov | https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
