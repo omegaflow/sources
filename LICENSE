@@ -182,6 +182,7 @@ https://github.com/omegaflow/sources/releases/download/copernicus-dem-30m.s3.ama
 https://github.com/omegaflow/sources/releases/download/copernicus-dem-90m.s3.amazonaws.com/copernicus_dem_90m_N50_E010.bin | free-open | https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf
 https://github.com/omegaflow/sources/releases/download/cpc.ncep.noaa.gov/qbo_30hpa.csv | PD-USGov | https://gml.noaa.gov/about/disclaimer.html
 https://github.com/omegaflow/sources/releases/download/craam-files-bucket.s3.amazonaws.com/vlf_awesome.csv | PD | https://registry.opendata.aws/craam-open-vlf/
+https://github.com/omegaflow/sources/releases/download/craam-files-bucket.s3.amazonaws.com/waldo_ab.csv | PD | https://registry.opendata.aws/craam-open-vlf/
 https://github.com/omegaflow/sources/releases/download/crystallography.net/eels_acoustic.bin | CC-BY-4.0 | https://zenodo.org/records/21859473
 https://github.com/omegaflow/sources/releases/download/crystallography.net/rixs_charge.bin | CC-BY-4.0 | https://zenodo.org/records/15179114
 https://github.com/omegaflow/sources/releases/download/crystallography.net/rixs_spin.bin | CC-BY-4.0 | https://zenodo.org/records/7286412
