@@ -1629,6 +1629,7 @@ https://github.com/omegaflow/sources/releases/download/ser.im-ldi.com/mariner_m1
 https://github.com/omegaflow/sources/releases/download/ser.im-ldi.com/mariner_m10_edr.bin | CC0-1.0 | https://doi.org/10.17189/1520314
 https://github.com/omegaflow/sources/releases/download/service.earthscope.org/fdsn_waveform.bin | CC-BY-4.0 | https://www.earthscope.org/sponsored-open-data/
 https://github.com/omegaflow/sources/releases/download/services.swpc.noaa.gov/swpc_efield.bin | PD-USGov | https://gml.noaa.gov/about/disclaimer.html
+https://github.com/omegaflow/sources/releases/download/services.swpc.noaa.gov/swpc_radio_bursts.bin | PD-USGov | https://gml.noaa.gov/about/disclaimer.html
 https://github.com/omegaflow/sources/releases/download/skvo.science.upjs.sk/tap-sync-REQUEST-doQuery-LANG-ADQL-FORMAT-json-QUERY-SELECT_TOP_5000_o.raj2000_o.dej2000_l.object_id_l.passband_l.obs_time_l.magnitude_FROM_ogle.lightcurves_AS_l_JOIN_ogle.objects_all_AS_o_ON_l.object_id-o.object_id.json | CC-BY-NC-4.0 | https://ogle.astrouw.edu.pl/atlas/terms.html
 https://github.com/omegaflow/sources/releases/download/sne.space/osc_transients.bin | MIT | https://github.com/astrocatalogs/OACAPI
 https://github.com/omegaflow/sources/releases/download/space.fmi.fi/fmi_gic.bin | CC-BY-4.0 | https://en.ilmatieteenlaitos.fi/open-data-licence
