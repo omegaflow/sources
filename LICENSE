@@ -351,6 +351,7 @@ https://github.com/omegaflow/sources/releases/download/itrf.ign.fr/sinex.bin | e
 https://github.com/omegaflow/sources/releases/download/jades.herts.ac.uk/jades_spectra.bin | CC-BY-4.0 | https://archive.stsci.edu/hlsp/jades
 https://github.com/omegaflow/sources/releases/download/jeodpp.jrc.ec.europa.eu/edgar_v81_so2_emission.nc.zip | CC-BY-4.0 | https://edgar.jrc.ec.europa.eu/
 https://github.com/omegaflow/sources/releases/download/jeodpp.jrc.ec.europa.eu/ghsl_built_s.bin | CC-BY-4.0 | https://jeodpp.jrc.ec.europa.eu/
+https://github.com/omegaflow/sources/releases/download/jsoc.stanford.edu/aia2013_01.bin | CC0-1.0 | http://jsoc.stanford.edu/JSOC_Data_Policy.html
 https://github.com/omegaflow/sources/releases/download/jsoc.stanford.edu/aia2013_02.bin | CC0-1.0 | http://jsoc.stanford.edu/JSOC_Data_Policy.html
 https://github.com/omegaflow/sources/releases/download/jsoc.stanford.edu/aia2013_03.bin | CC0-1.0 | http://jsoc.stanford.edu/JSOC_Data_Policy.html
 https://github.com/omegaflow/sources/releases/download/jsoc.stanford.edu/aia2013_04.bin | CC0-1.0 | http://jsoc.stanford.edu/JSOC_Data_Policy.html
@@ -390,7 +391,6 @@ https://github.com/omegaflow/sources/releases/download/jsoc.stanford.edu/aia2015
 https://github.com/omegaflow/sources/releases/download/jsoc.stanford.edu/aia2015_11.bin | CC0-1.0 | http://jsoc.stanford.edu/JSOC_Data_Policy.html
 https://github.com/omegaflow/sources/releases/download/jsoc.stanford.edu/aia2015_12.bin | CC0-1.0 | http://jsoc.stanford.edu/JSOC_Data_Policy.html
 https://github.com/omegaflow/sources/releases/download/jsoc.stanford.edu/aia2015_fullyear.bin | CC0-1.0 | http://jsoc.stanford.edu/JSOC_Data_Policy.html
-https://github.com/omegaflow/sources/releases/download/jsoc.stanford.edu/aia_hourly.bin | CC0-1.0 | http://jsoc.stanford.edu/JSOC_Data_Policy.html
 https://github.com/omegaflow/sources/releases/download/jsoc.stanford.edu/hmi_m_720s.bin | CC0-1.0 | http://jsoc.stanford.edu/JSOC_Data_Policy.html
 https://github.com/omegaflow/sources/releases/download/kcdc.iap.kit.edu/kcdc_kascade.bin | kcdc-eula | https://kcdc.iap.kit.edu
 https://github.com/omegaflow/sources/releases/download/lambda.gsfc.nasa.gov/cmb_act_f150_n64.json | PD-USGov | https://sti.nasa.gov/disclaimers/
