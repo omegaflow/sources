@@ -251,6 +251,7 @@ https://github.com/omegaflow/sources/releases/download/dataverse.harvard.edu/mwo
 https://github.com/omegaflow/sources/releases/download/dc.g-vo.org/tap-sync-REQUEST-doQuery-LANG-ADQL-FORMAT-json-QUERY-SELECT_TOP_3000_raj2000_dej2000_flux_dens_blue_flux_dens_red_FROM_ohmaser.masers_WHERE_flux_dens_red_IS_NOT_NULL.json | per-service-terms | https://dc.g-vo.org
 https://github.com/omegaflow/sources/releases/download/dc.g-vo.org/tap-sync-REQUEST-doQuery-LANG-ADQL-FORMAT-json-QUERY-SELECT_TOP_3000_raj2000_dej2000_rv_teff_k_Jmag_parallax_FROM_rave.main_WHERE_parallax_IS_NOT_NULL.json | per-service-terms | https://dc.g-vo.org
 https://github.com/omegaflow/sources/releases/download/dd.weather.gc.ca/eccc_gdps_15km.grib2 | OGL-Canada-2.0 | https://open.canada.ca/en/open-government-licence-canada
+https://github.com/omegaflow/sources/releases/download/deepspace.jpl.nasa.gov/icrf3_ddor.json | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://github.com/omegaflow/sources/releases/download/doi.pangaea.de/pangaea_758961.json | CC-BY-3.0 | https://creativecommons.org/licenses/by/3.0/
 https://github.com/omegaflow/sources/releases/download/doi.pangaea.de/pangaea_967167.json | CC-BY-3.0 | https://creativecommons.org/licenses/by/3.0/
 https://github.com/omegaflow/sources/releases/download/donnees-data.asc-csa.gc.ca/carisma_mag.bin | OGL-Canada-2.0 | https://open.canada.ca/en/open-government-licence-canada
