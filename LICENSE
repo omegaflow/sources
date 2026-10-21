@@ -42,7 +42,6 @@ https://aviationweather.gov/api/data/metar?ids=EDDF,EDDM,EGLL,KJFK,RJTT&format=j
 https://aviationweather.gov/api/data/pirep?bbox=-90,-180,90,180&hours=3&format=json | PD-USGov | https://gml.noaa.gov/about/disclaimer.html
 https://aviationweather.gov/api/data/pirep?id=KJFK&distance=2000&format=json&age=6 | PD-USGov | https://gml.noaa.gov/about/disclaimer.html
 https://babamul.caltech.edu/api/babamul/surveys/ZTF/alerts | babamul-no-license | https://babamul.caltech.edu/
-https://cdaweb.gsfc.nasa.gov/hapi/data?id=DSCOVR_H0_MAG&time.min={yesterday}T00:00:00Z&time.max={today}T00:00:00Z&parameters=B1F1,B1GSE&format=json | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://cdaweb.gsfc.nasa.gov/hapi/data?id=MMS1_EDP_FAST_L2_DCE&time.min={hour_ago}T00:00:00Z&time.max={now}Z&parameters=mms1_edp_dce_gse_fast_l2&format=json | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://cdaweb.gsfc.nasa.gov/hapi/data?id=MMS1_FGM_SRVY_L2@0&time.min={hour_ago}T00:00:00Z&time.max={now}Z&parameters=mms1_fgm_b_gse_srvy_l2_clean&format=json | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://cdaweb.gsfc.nasa.gov/hapi/data?id=MMS1_FPI_FAST_L2_DES-MOMS&time.min={hour_ago}T00:00:00Z&time.max={now}Z&parameters=mms1_des_numberdensity_fast,mms1_des_bulkv_gse_fast&format=json | PD-USGov | https://sti.nasa.gov/disclaimers/
@@ -118,7 +117,6 @@ https://gcn.gsfc.nasa.gov/amon_icecube_gold_bronze_events.html | other-attributi
 https://gea.esac.esa.int/tap-server/tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+500+ra,dec,phot_g_mean_mag,parallax+FROM+gaiadr3.gaia_source+WHERE+non_single_star+>+0+AND+phot_g_mean_mag+<+14 | CC-BY-NC-3.0-IGO | https://www.cosmos.esa.int/web/esdc/terms-and-conditions
 https://gea.esac.esa.int/tap-server/tap/sync?request=doQuery&lang=adql&format=json&query=SELECT+TOP+500+ra,dec,phot_g_mean_mag,parallax,bp_rp+FROM+gaiadr3.gaia_source+WHERE+bp_rp+<+0+AND+parallax+>+10+AND+phot_g_mean_mag+<+18 | CC-BY-NC-3.0-IGO | https://www.cosmos.esa.int/web/esdc/terms-and-conditions
 https://geofon.gfz.de/fdsnws/station/1/query?level=station&format=text&network=GE | CC-BY-4.0 | https://geofon.gfz.de/eqinfo/faq/
-https://geomag.usgs.gov/ws/data/?id=FRD&type=variation&format=json&elements=H,D,Z&starttime={hour_ago}&endtime={now} | PD-USGov | https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
 https://github.com/VERITAS-Observatory/VERITAS-VTSCat | CC0-1.0 | https://github.com/VERITAS-Observatory/VERITAS-VTSCat
 https://github.com/omegaflow/sources/releases/download/ads.atmosphere.copernicus.eu/cams_so2_emission.nc | free-open | https://www.copernicus.eu/en/access-data/copyright-and-licences
 https://github.com/omegaflow/sources/releases/download/air-quality-api.open-meteo.com/openmeteo_birch_pollen.txt | CC-BY-4.0 | https://open-meteo.com/en/licence
@@ -2662,7 +2660,6 @@ https://maia.usno.navy.mil/ser7/finals2000A.all | CC0-1.0 | https://www.earthdat
 https://maps.sensor.community/data/v2/data.json | ODC-DbCL-1.0 | https://maps.sensor.community/
 https://mars.nasa.gov/rss/api/?feed=weather&category=mars2020&feedtype=json | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://mars.nasa.gov/rss/api/?feed=weather&category=msl&feedtype=json | PD-USGov | https://sti.nasa.gov/disclaimers/
-https://meeo-s5p.s3.amazonaws.com/?list-type=2&prefix=OFFL/L2__O3_TCL/&max-keys=100 | copernicus-attribution | https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
 https://mesonet.agron.iastate.edu/json/raob.py?station=OAX&ts={yesterday_nodashes}0000 | PD | https://mesonet.agron.iastate.edu/disclaimer.php
 https://naif.jpl.nasa.gov/pub/naif/JUICE/kernels/spk/juice_crema_5_2_v01.bsp | PD | https://naif.jpl.nasa.gov/naif/rules.html
 https://naif.jpl.nasa.gov/pub/naif/generic_kernels/lsk/naif0012.tls | PD | https://naif.jpl.nasa.gov/naif/rules.html
