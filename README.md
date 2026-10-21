@@ -2,4 +2,4 @@
 
 Flattened CDN assets referenced by `phi/sources.φ`; the register is `phi/sources.φ`.
 Source attribution is generated into `LICENSE` from the `terms` lines.
-Measured: 141 netlocs, 2857 terms directives, 0 blocks carry no terms.
+Measured: 140 netlocs, 2856 terms directives, 0 blocks carry no terms.

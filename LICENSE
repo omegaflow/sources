@@ -2752,7 +2752,6 @@ https://ws-uv.canfar.net/youcat/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=
 https://ws-uv.canfar.net/youcat/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+TOP+5000+RA,DEC,Total_flux,E_Total_flux,Peak_flux,E_Peak_flux+FROM+cirada.VLASS_Component+WHERE+Total_flux+IS+NOT+NULL | cadc-open | https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/
 https://ws-uv.canfar.net/youcat/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+TOP+5000+RA_Source,DEC_Source,Total_flux_source,E_Total_flux_source+FROM+cirada.VLASSQL_Source+WHERE+Total_flux_source+IS+NOT+NULL | cadc-open | https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/
 https://www.carisma.ca/data | OGL-Canada-2.0 | https://open.canada.ca/en/open-government-licence-canada
-https://www.cseslimadou.it/public-data-download/ | pending | https://www.cseslimadou.it/public-data-download/
 https://www.gmrt.org/services/GridServer?minlongitude=-10&maxlongitude=-9&minlatitude=40&maxlatitude=41&format=esriascii | CC-BY-4.0 | https://www.gmrt.org/about/terms_of_use.php
 https://www.gmrt.org/services/GridServer?minlongitude=-10&maxlongitude=-9&minlatitude=40&maxlatitude=41&format=geotiff | CC-BY-4.0 | https://www.gmrt.org/about/terms_of_use.php
 https://www.ieeg.org/services | ieeg-terms | https://www.ieeg.org/services
