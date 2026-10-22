@@ -1653,6 +1653,7 @@ https://github.com/omegaflow/sources/releases/download/sentinel1euwest.blob.core
 https://github.com/omegaflow/sources/releases/download/ser.im-ldi.com/mariner_m10_camera_angles.txt | PD | https://ser.im-ldi.com/M10/
 https://github.com/omegaflow/sources/releases/download/ser.im-ldi.com/mariner_m10_edr.bin | CC0-1.0 | https://doi.org/10.17189/1520314
 https://github.com/omegaflow/sources/releases/download/service.earthscope.org/fdsn_waveform.bin | CC-BY-4.0 | https://www.earthscope.org/sponsored-open-data/
+https://github.com/omegaflow/sources/releases/download/service.earthscope.org/fdsn_waveform_bdf_pa.bin | CC-BY-4.0 | https://www.earthscope.org/sponsored-open-data/
 https://github.com/omegaflow/sources/releases/download/services.swpc.noaa.gov/rtsw.txt | PD-USGov | https://www.swpc.noaa.gov/content/disclaimer
 https://github.com/omegaflow/sources/releases/download/services.swpc.noaa.gov/swpc_efield.bin | PD-USGov | https://gml.noaa.gov/about/disclaimer.html
 https://github.com/omegaflow/sources/releases/download/services.swpc.noaa.gov/swpc_radio_bursts.bin | PD-USGov | https://gml.noaa.gov/about/disclaimer.html
