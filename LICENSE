@@ -2681,7 +2681,6 @@ https://opendata.auger.org/catalog/data.zip | CC-BY-SA-4.0 | https://opendata.au
 https://pds-geosciences.wustl.edu/venera/mpi-radiometry.dat | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://pds-geosciences.wustl.edu/venera/mpi-venus-alt.dat | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://pds-ppi.igpp.ucla.edu/annex/GO-X-RSS-1-ODR-V1.0/ | PD-USGov-PDS | https://pds-ppi.igpp.ucla.edu/
-https://pds-ppi.igpp.ucla.edu/mission/Mariner%2010 | PD-USGov-PDS | https://pds-ppi.igpp.ucla.edu/
 https://pds-rings.seti.org/pds4/bundles/voyager_rss_raw/ | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://pradan.issdc.gov.in | pradan-terms | https://pradan.issdc.gov.in
 https://raw.githubusercontent.com/fieldtrip/fieldtrip/master/template/electrode/standard_1005.elc | GPL-3.0 | https://raw.githubusercontent.com/fieldtrip/fieldtrip/master/COPYING
@@ -2741,7 +2740,6 @@ https://vires.services/hapi/data?id=SW_FAST_EFIA_LP_1B&start={yesterday}T12:00:0
 https://vires.services/hapi/data?id=SW_FAST_FACATMS_2F&start={yesterday}T12:00:00Z&stop={yesterday}T13:00:00Z&parameters=IRC,FAC&format=json | vires-esa-attribution | https://vires.services/
 https://vires.services/hapi/data?id=SW_FAST_MAGA_LR_1B&start={yesterday}T12:00:00Z&stop={yesterday}T13:00:00Z&parameters=F&format=json | vires-esa-attribution | https://vires.services/
 https://vires.services/hapi/data?id=SW_FAST_TECATMS_2F&start={yesterday}T12:00:00Z&stop={yesterday}T13:00:00Z&parameters=Absolute_VTEC&format=json | vires-esa-attribution | https://vires.services/
-https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=II/346/jsdc_v2&-out.max=465877&-out.all&-out.add=_RAJ2000,_DEJ2000 | vizier-scientific-free | https://cds.unistra.fr/vizier-org/licences_vizier.html
 https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=III/283&-out.max=518387&-out.all | vizier-scientific-free | https://cds.unistra.fr/vizier-org/licences_vizier.html
 https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J/A+A/598/A78&-out.max=623604&-out.all | vizier-scientific-free | https://cds.unistra.fr/vizier-org/licences_vizier.html
 https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J/A+A/633/A99/members&-out.max=100000 | vizier-scientific-free | https://cds.unistra.fr/vizier-org/licences_vizier.html
@@ -2861,4 +2859,4 @@ https://zenodo.org/records/10620251/files/Proudfoot23_TNBFits.zip | CC-BY-4.0 | 
 https://zenodo.org/records/10620251/files/multimoon-1.0.zip | CC-BY-4.0 | https://zenodo.org/records/10620251
 https://zenodo.org/records/10794666/files/2007_10_10_Gallagher%20et%20al_DAP%202.0_ESE-RFC-004v1.2.pdf | CC-BY-4.0 | https://zenodo.org/records/10794666
 
-0 blocks carry no terms
+2 blocks carry no terms
