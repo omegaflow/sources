@@ -1769,6 +1769,7 @@ https://maia.usno.navy.mil/ser7/finals2000A.all | CC0-1.0 | https://www.earthdat
 https://maps.sensor.community/data/v2/data.json | ODC-DbCL-1.0 | https://maps.sensor.community/
 https://mars.nasa.gov/rss/api/?feed=weather&category=mars2020&feedtype=json | PD-USGov | https://sti.nasa.gov/disclaimers/
 https://mars.nasa.gov/rss/api/?feed=weather&category=msl&feedtype=json | PD-USGov | https://sti.nasa.gov/disclaimers/
+https://meeo-s5p.s3.amazonaws.com/OFFL/L2__O3_TCL/2018/04/30/S5P_OFFL_L2__O3_TCL_20180430T105026_20180506T131804_02824_01_010105_20181212T112006.nc | free-open | https://sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice
 https://mesonet.agron.iastate.edu/json/raob.py?station=OAX&ts={yesterday_nodashes}0000 | PD | https://mesonet.agron.iastate.edu/disclaimer.php
 https://nxsa.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=json&QUERY=SELECT+TOP+5000+ra,dec,ep_flux+FROM+xsa.v_epic_source+WHERE+ep_flux+IS+NOT+NULL | CC-BY-NC-3.0-IGO | https://www.cosmos.esa.int/web/esdc/terms-and-conditions
 https://opendata.auger.org/catalog/data.zip | CC-BY-SA-4.0 | https://opendata.auger.org/
