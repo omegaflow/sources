@@ -1,5 +1,5 @@
 # omegaflow/sources — per-source attribution
-# Generated from the `terms` directives in phi/sources.φ.
+# Generated from the `terms` directives in phi/measurements.φ.
 # Each line: <source-url> | <terms-token> | <terms-url>
 # One line per source; a source repeated carries disagreeing terms — never smoothed.
 
