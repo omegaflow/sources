@@ -3,6 +3,5 @@
 # Each line: <source-url> | <terms-token> | <terms-url>
 # One line per source; a source repeated carries disagreeing terms — never smoothed.
 
-https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?id=abk/best-avail/PT1M/xyzf&time.min=2026-09-05T03:20:45Z&time.max=2026-09-05T15:20:45Z&format=json | CC-BY-NC-4.0 | https://intermagnet.org/data_conditions.html
 
-0 blocks carry no terms
+1 blocks carry no terms
