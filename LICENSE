@@ -4,6 +4,7 @@
 # One line per source; a source repeated carries disagreeing terms — never smoothed.
 
 https://github.com/omegaflow/sources/releases/download/cdaweb.gsfc.nasa.gov/dmsp16_ssj.bin | CC0-1.0 | https://spdf.gsfc.nasa.gov/data_use_policy.html
+https://github.com/omegaflow/sources/releases/download/isdc-data.gfz.de/swarm_fac.bin | CC-BY-4.0 | https://earth.esa.int/eogateway/catalog/swarm-level-2-daily
 https://github.com/omegaflow/sources/releases/download/zenodo.org/ampere_fac.bin | CC0-1.0 | https://zenodo.org/records/22345897
 https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?id=aae/best-avail/PT1M/xyzf&time.min=2015-11-01T00:00:00Z&time.max=2015-11-01T11:59:00Z&format=json | CC-BY-NC-4.0 | https://intermagnet.org/data_conditions.html
 https://imag-data.bgs.ac.uk/GIN_V1/hapi/data?id=abk/best-avail/PT1M/xyzf&time.min=2026-09-05T03:20:45Z&time.max=2026-09-05T15:20:45Z&format=json | CC-BY-NC-4.0 | https://intermagnet.org/data_conditions.html
